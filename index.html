@@ -58,10 +58,9 @@
       margin-bottom: 15px;
       font-size: clamp(1.4rem, 4vw, 1.8rem);
     }
-    .checklist-img {
-      width: 100%;
-      height: auto;
-      display: block;
+    .checklist-preview {
+      background: #fff;
+      padding: 20px;
       border-radius: 8px;
       box-shadow: 0 2px 8px rgba(0,0,0,0.1);
       margin-bottom: 20px;
@@ -110,20 +109,30 @@
   <h1>Compliance Isn’t Efficiency</h1>
   <p>Discover 10 Ways South African SMEs Can Save Tax</p>
   <button class="cta-btn" onclick="document.getElementById('lead-form').scrollIntoView({behavior:'smooth'})">
-    Download Free Checklist
+    Get Free Checklist
   </button>
 </header>
 
 <section>
-  <h2>Your Free Checklist</h2>
-  <!-- Load image directly from same folder as index.html -->
-  <img src="./checklist.png" alt="Tax Savings Checklist" class="checklist-img" />
-  <p>MRN Administrators’ 10‑Point Tax Savings Checklist helps you uncover inefficiencies and unlock savings. Designed specifically for South African SMEs.</p>
+  <h2>Why You Need This</h2>
+  <p>Most SMEs assume that if SARS is satisfied, everything’s fine. But compliance doesn’t always mean efficiency. Missed deductions, poor structuring, and tax blind spots quietly drain profits.</p>
+</section>
+
+<section class="checklist-preview">
+  <h2>Checklist Preview</h2>
+  <ul>
+    <li>Optimise business structure</li>
+    <li>Maximise allowable deductions</li>
+    <li>Leverage Section 12J & 12B incentives</li>
+    <li>Review VAT registration thresholds</li>
+  </ul>
+  <p><strong>Get the full 10‑point checklist by signing up below.</strong></p>
 </section>
 
 <section id="lead-form">
-  <h2>Get Your Copy + Free Review</h2>
-  <form action="https://formspree.io/f/maypwnyo" method="POST">
+  <h2>Sign Up to Receive Your Free Checklist</h2>
+  <!-- Formspree handles email delivery + redirect -->
+  <form action="https://formspree.io/f/maypwnyo" method="POST" onsubmit="window.location.href='thankyou.html'">
     <input type="text" name="name" placeholder="Your Name" required />
     <input type="email" name="email" placeholder="Your Email" required />
     <input type="text" name="business" placeholder="Business Name" required />
