@@ -4,103 +4,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MRN Administrators | 10‑Point Tax Savings Checklist</title>
+  <title>Better Practice Management | 10‑Point Tax Savings Checklist</title>
   <style>
-    :root {
-      --primary: #004aad;
-      --secondary: #0077cc;
-      --accent: #ffcc00;
-      --light: #f9f9f9;
-      --dark: #333;
-    }
-    body {
-      font-family: 'Segoe UI', Arial, sans-serif;
-      margin: 0;
-      background: var(--light);
-      color: var(--dark);
-      line-height: 1.6;
-    }
-    header {
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
-      color: #fff;
-      text-align: center;
-      padding: 40px 20px;
-    }
-    header h1 {
-      font-size: clamp(1.8rem, 5vw, 2.5rem);
-      margin-bottom: 10px;
-    }
-    header p {
-      font-size: clamp(1rem, 3.5vw, 1.2rem);
-      margin-bottom: 20px;
-    }
-    .cta-btn {
-      background: var(--accent);
-      color: #000;
-      padding: 12px 25px;
-      border: none;
-      border-radius: 5px;
-      font-size: 1rem;
-      cursor: pointer;
-      transition: background 0.3s ease;
-      font-weight: bold;
-    }
-    .cta-btn:hover {
-      background: #ffdb4d;
-    }
-    section {
-      padding: 40px 20px;
-      max-width: 600px;
-      margin: auto;
-    }
-    section h2 {
-      color: var(--primary);
-      margin-bottom: 15px;
-      font-size: clamp(1.4rem, 4vw, 1.8rem);
-    }
-    .checklist-preview {
-      background: #fff;
-      padding: 20px;
-      border-radius: 8px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-      margin-bottom: 20px;
-    }
-    form {
-      background: #fff;
-      padding: 20px;
-      border-radius: 8px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    form input, form button {
-      padding: 12px;
-      border: 1px solid #ccc;
-      border-radius: 5px;
-      font-size: 1rem;
-    }
-    form button {
-      background: var(--primary);
-      color: #fff;
-      border: none;
-      cursor: pointer;
-      transition: background 0.3s ease;
-    }
-    form button:hover {
-      background: var(--secondary);
-    }
-    footer {
-      background: #eee;
-      text-align: center;
-      padding: 15px;
-      font-size: 0.9rem;
-      color: var(--dark);
-    }
-    footer span {
-      font-weight: bold;
-      color: var(--primary);
-    }
+    :root { --primary:#004aad; --secondary:#0077cc; --accent:#ffcc00; --light:#f9f9f9; --dark:#333; }
+    body { font-family:'Segoe UI',Arial,sans-serif; margin:0; background:var(--light); color:var(--dark); line-height:1.6; }
+    header { background:linear-gradient(135deg,var(--primary),var(--secondary)); color:#fff; text-align:center; padding:40px 20px; }
+    header h1 { font-size:clamp(1.8rem,5vw,2.5rem); margin-bottom:10px; }
+    header p { font-size:clamp(1rem,3.5vw,1.2rem); margin-bottom:20px; }
+    .cta-btn { background:var(--accent); color:#000; padding:12px 25px; border:none; border-radius:5px; font-size:1rem; cursor:pointer; transition:background 0.3s ease; font-weight:bold; }
+    .cta-btn:hover { background:#ffdb4d; }
+    section { padding:40px 20px; max-width:600px; margin:auto; }
+    section h2 { color:var(--primary); margin-bottom:15px; font-size:clamp(1.4rem,4vw,1.8rem); }
+    .checklist-preview { background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1); margin-bottom:20px; }
+    form { background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1); display:flex; flex-direction:column; gap:12px; }
+    form input, form button { padding:12px; border:1px solid #ccc; border-radius:5px; font-size:1rem; }
+    form button { background:var(--primary); color:#fff; border:none; cursor:pointer; transition:background 0.3s ease; }
+    form button:hover { background:var(--secondary); }
+    footer { background:#eee; text-align:center; padding:15px; font-size:0.9rem; color:var(--dark); }
+    footer a { font-weight:bold; color:var(--primary); text-decoration:none; }
   </style>
 </head>
 <body>
@@ -131,7 +52,6 @@
 
 <section id="lead-form">
   <h2>Sign Up to Receive Your Free Checklist</h2>
-  <!-- Formspree handles email delivery + redirect -->
   <form action="https://formspree.io/f/maypwnyo" method="POST" onsubmit="window.location.href='thankyou.html'">
     <input type="text" name="name" placeholder="Your Name" required />
     <input type="email" name="email" placeholder="Your Email" required />
@@ -141,7 +61,7 @@
 </section>
 
 <footer>
-  Powered By <span>SMECashbook.co.za</span>
+  Sponsored By Better Practice Management | Powered By <a href="https://smecashbook.co.za" target="_blank">SMECashbook.co.za</a>
 </footer>
 
 </body>
