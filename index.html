@@ -1,84 +1,42 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MRN Administrators | 10-Point Tax Savings Checklist</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MRN Administrators | 10‑Point Tax Savings Checklist</title>
   <style>
-    :root {
-      --primary: #004aad;
-      --secondary: #0077cc;
-      --accent: #ffcc00;
-      --light: #f9f9f9;
-      --dark: #333;
-    }
     body {
       font-family: 'Segoe UI', Arial, sans-serif;
       margin: 0;
-      padding: 0;
-      background: var(--light);
-      color: var(--dark);
+      background: #f9f9f9;
+      color: #333;
       line-height: 1.6;
     }
     header {
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      background: linear-gradient(135deg, #004aad, #0077cc);
       color: #fff;
-      padding: 40px 20px;
       text-align: center;
+      padding: 40px 20px;
     }
-    header h1 {
-      font-size: clamp(1.8rem, 5vw, 2.5rem);
-      margin-bottom: 10px;
-    }
-    header p {
-      font-size: clamp(1rem, 3.5vw, 1.2rem);
-      margin-bottom: 20px;
-    }
+    header h1 { font-size: 2rem; margin-bottom: 10px; }
+    header p { font-size: 1.1rem; margin-bottom: 20px; }
     .cta-btn {
-      background: var(--accent);
+      background: #ffcc00;
       color: #000;
       padding: 12px 25px;
       border: none;
       border-radius: 5px;
-      font-size: 1rem;
       cursor: pointer;
-      transition: background 0.3s ease;
+      font-weight: bold;
     }
-    .cta-btn:hover {
-      background: #ffdb4d;
-    }
-    section {
-      padding: 40px 20px;
-      max-width: 600px;
-      margin: auto;
-    }
-    section h2 {
-      color: var(--primary);
-      margin-bottom: 15px;
-      font-size: clamp(1.4rem, 4vw, 1.8rem);
-    }
-    .checklist {
-      background: #fff;
-      padding: 20px;
+    section { max-width: 600px; margin: auto; padding: 40px 20px; }
+    section h2 { color: #004aad; margin-bottom: 15px; }
+    .checklist-img {
+      width: 100%;
       border-radius: 8px;
       box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-    }
-    .checklist ul {
-      list-style: none;
-      padding: 0;
-    }
-    .checklist li {
-      margin: 12px 0;
-      padding-left: 25px;
-      position: relative;
-      font-size: 0.95rem;
-    }
-    .checklist li::before {
-      content: "✔";
-      position: absolute;
-      left: 0;
-      color: var(--secondary);
-      font-weight: bold;
+      margin-bottom: 20px;
     }
     form {
       background: #fff;
@@ -96,43 +54,20 @@
       font-size: 1rem;
     }
     form button {
-      background: var(--primary);
+      background: #004aad;
       color: #fff;
       border: none;
       cursor: pointer;
-      transition: background 0.3s ease;
     }
-    form button:hover {
-      background: var(--secondary);
-    }
-    .trust {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 15px;
-      text-align: center;
-    }
-    .trust div {
-      background: #fff;
-      padding: 15px;
-      border-radius: 6px;
-      box-shadow: 0 1px 5px rgba(0,0,0,0.1);
-    }
-    @media (min-width: 768px) {
-      .trust {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
+    form button:hover { background: #0077cc; }
     footer {
       background: #eee;
       text-align: center;
       padding: 15px;
       font-size: 0.9rem;
-      color: var(--dark);
+      color: #333;
     }
-    footer span {
-      font-weight: bold;
-      color: var(--primary);
-    }
+    footer span { font-weight: bold; color: #004aad; }
   </style>
 </head>
 <body>
@@ -140,47 +75,25 @@
 <header>
   <h1>Compliance Isn’t Efficiency</h1>
   <p>Discover 10 Ways South African SMEs Can Save Tax</p>
-  <button class="cta-btn">Download Free Checklist</button>
+  <button class="cta-btn" onclick="document.getElementById('lead-form').scrollIntoView({behavior:'smooth'})">
+    Download Free Checklist
+  </button>
 </header>
 
 <section>
-  <h2>The Problem</h2>
-  <p>Most SMEs assume that if SARS is satisfied, everything’s fine. But compliance doesn’t always mean efficiency. Missed deductions, poor structuring, and tax blind spots quietly drain profits.</p>
-</section>
-
-<section>
-  <h2>The Solution</h2>
+  <h2>Your Free Checklist</h2>
+  <img src="17866444572234.png" alt="Tax Savings Checklist" class="checklist-img" />
   <p>MRN Administrators’ 10‑Point Tax Savings Checklist helps you uncover inefficiencies and unlock savings. Designed specifically for South African SMEs.</p>
 </section>
 
-<section class="checklist">
-  <h2>Checklist Preview</h2>
-  <ul>
-    <li>Optimise business structure</li>
-    <li>Maximise allowable deductions</li>
-    <li>Leverage Section 12J and 12B incentives</li>
-    <li>Review VAT registration thresholds</li>
-  </ul>
-  <button class="cta-btn">Get Full Checklist Now</button>
-</section>
-
-<section>
-  <h2>Download Your Free Checklist</h2>
-  <form>
-    <input type="text" placeholder="Your Name" required>
-    <input type="email" placeholder="Your Email" required>
-    <input type="text" placeholder="Business Size" required>
+<section id="lead-form">
+  <h2>Get Your Copy + Free Review</h2>
+  <form action="https://formspree.io/f/maypwnyo" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <input type="text" name="business" placeholder="Business Name" required />
     <button type="submit">Download & Book Review</button>
   </form>
-</section>
-
-<section>
-  <h2>Trusted By SMEs Nationwide</h2>
-  <div class="trust">
-    <div>✔ Testimonials</div>
-    <div>✔ Industry Logos</div>
-    <div>✔ Compliance Guarantee</div>
-  </div>
 </section>
 
 <footer>
